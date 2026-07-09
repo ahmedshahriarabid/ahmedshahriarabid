@@ -1,11 +1,11 @@
 # Hi, I'm Abid 👋
 
-🎯 **Aspiring Data Analyst | Future Full-Stack Data Scientist**  
+🎯 **Aspiring Data Analyst**
 Passionate about turning raw data into actionable insights that drive business decisions. Currently sharpening my Excel and dashboarding skills while preparing for a career in data analytics.
 
 ## 🔍 What I’m Working On
 - Analyzing real-world datasets to uncover trends and insights  
-- Building interactive dashboards with **Excel, Pivot Tables & Slicers**  
+- Building interactive dashboards with **Power BI, Pivot Tables & Slicers**  
 - Translating complex data into **clear, actionable business stories**
 
 ## 📊 Skills & Tools
