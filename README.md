@@ -1,6 +1,7 @@
 # Hi, I'm Abid 👋
 
 🎯 **Aspiring Data Analyst**
+
 Passionate about turning raw data into actionable insights that drive business decisions. Currently sharpening my Excel and dashboarding skills while preparing for a career in data analytics.
 
 ## 🔍 What I’m Working On
